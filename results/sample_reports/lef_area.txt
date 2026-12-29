@@ -1,0 +1,4 @@
+TOTAL CELL AREA     : 887.8662 um^2
+Netlist instances       : 230
+LEF-mapped instances    : 230
+Unmapped instances      : 0

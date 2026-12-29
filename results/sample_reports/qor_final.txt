@@ -1,0 +1,8 @@
+  Module:                 counter32
+Clock Period
+clk   1200.0
+ Group   Path Slack  TNS     Paths
+clk             8.2   0.0          0
+Leaf Instance Count             230
+Sequential Instance Count        32
+Combinational Instance Count    198

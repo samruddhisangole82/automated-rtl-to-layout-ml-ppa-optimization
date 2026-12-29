@@ -1,0 +1,7 @@
+design,setting,clock_period_ps,wns_ps,tns_ps,violating_paths,wns_ns,tns_ns,total_instances,physical_instances,sequential_instances,combinational_instances,hierarchical_instances,max_fanout_observed,average_fanout,genus_runtime_s,leakage_power_w,internal_power_w,switching_power_w,total_power_w,area_um2
+counter32,g_fast,1250.0,3.6,0.0,0.0,0.0036,0.0,223.0,0.0,32.0,191.0,0.0,32.0,2.2,6.41512,5.45819e-08,0.000193822,1.90873e-05,0.000212964,908.8992
+counter32,g_balanced,1450.0,60.2,0.0,0.0,0.0602,0.0,222.0,0.0,32.0,190.0,0.0,32.0,2.2,6.362674,5.63537e-08,0.000158724,1.64678e-05,0.000175248,942.5862
+counter32,g_relaxed,1650.0,240.7,0.0,0.0,0.2407,0.0,212.0,0.0,32.0,180.0,0.0,32.0,2.2,6.428407,5.47764e-08,0.000140983,1.44971e-05,0.000155535,922.7673
+demo_mod_counter,g_fast,1250.0,19.3,0.0,0.0,0.0193,0.0,225.0,0.0,32.0,193.0,0.0,32.0,2.2,7.34663,4.97846e-08,0.000190518,1.88126e-05,0.00020938,830.1366
+demo_mod_counter,g_balanced,1450.0,217.7,0.0,0.0,0.2177,0.0,223.0,0.0,32.0,191.0,0.0,32.0,2.2,7.404097,5.11358e-08,0.000159631,1.6403e-05,0.000176085,885.3354
+demo_mod_counter,g_relaxed,1650.0,384.6,0.0,0.0,0.3846,0.0,202.0,0.0,32.0,170.0,0.0,32.0,2.2,7.419023,4.85563e-08,0.000140091,1.44045e-05,0.000154544,847.4076

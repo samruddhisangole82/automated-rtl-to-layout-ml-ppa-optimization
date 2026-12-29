@@ -1,0 +1,5 @@
+design,config_id,target_clock_ns,core_utilization_pct,aspect_ratio,placement_density_pct,setup_wns_ns,hold_wns_ns,setup_tns_ns,hold_tns_ns,setup_violating_paths,hold_violating_paths,cell_count,cell_area_um2,wirelength_um,drc_violations,overflow_h_pct,overflow_v_pct,startpoint,endpoint,required_ns,arrival_ns,power_mw,synthesis_id
+counter32,A_baseline,1.65,60,1.0,54.967,0.025,0.038,0.000,0.000,0,0,271,847.818,2836.4800,0,0.00,0.00,count_reg[16]/Q,count_reg[31]/D,1.433,1.408,0.31021261,MLDEMO_21773a6f_99f671f372_g_relaxed
+counter32,A_shape,1.65,50,2.0,45.530,0.017,0.041,0.000,0.000,0,0,270,844.740,2688.1250,0,0.00,0.00,count_reg[0]/Q,count_reg[31]/D,1.432,1.415,0.31003612,MLDEMO_21773a6f_99f671f372_g_relaxed
+demo_mod_counter,A_baseline,1.65,60,1.0,54.460,0.014,0.025,0.000,0.000,0,0,239,770.526,2625.8250,0,0.00,0.00,count_reg[4]/Q,count_reg[30]/D,1.345,1.331,0.29434801,MLDEMO_6ff75e24_145450f6e8_g_relaxed
+demo_mod_counter,A_shape,1.65,50,2.0,45.230,0.019,0.026,0.000,0.000,0,0,243,767.858,2565.9550,0,0.00,0.00,count_reg[4]/Q,count_reg[31]/D,1.441,1.421,0.29359105,MLDEMO_6ff75e24_145450f6e8_g_relaxed

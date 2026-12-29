@@ -1,0 +1,7 @@
+stage,target,model,method,designs,scored_rows,mean_lodo_r2
+Genus,wns_ns,CatBoost,reference_input,31,2998,0.8582037546701711
+Innovus,setup_wns_ns,ExtraTrees,anchor_model,20,399,0.9937544775010642
+Innovus,wirelength_um,ExtraTrees,anchor_model_plus_genus,20,399,0.9753443638398623
+Innovus,power_total_raw,ExtraTrees,anchor_model,20,399,0.9700956294032064
+Innovus,placement_density_pct,ExtraTrees,anchor_model,20,399,0.9413173742637285
+Innovus,power_total_raw,ExtraTrees,anchor_model_plus_genus,20,399,0.9719065027876479

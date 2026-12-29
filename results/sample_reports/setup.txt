@@ -1,0 +1,5 @@
+|     Setup mode     |   all   | reg2reg | default |
+|           WNS (ns):|  0.017  |  0.017  |  0.628  |
+|           TNS (ns):|  0.000  |  0.000  |  0.000  |
+|    Violating Paths:|    0    |    0    |    0    |
+|          All Paths:|   95    |   32    |   95    |

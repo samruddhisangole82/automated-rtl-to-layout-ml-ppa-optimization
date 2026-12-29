@@ -1,0 +1,6 @@
+# Linux Bash. Copy outside the repo and replace these paths before sourcing.
+# Initialize the site's Cadence tools and licensing separately.
+export LIBERTY=/path/to/slow.lib
+export TECH_LEF=/path/to/technology.lef
+export MACRO_LEF=/path/to/standard-cells.lef
+export QRC_TECH=/path/to/qrcTechFile

@@ -1,0 +1,7 @@
+design,config_id,predicted_setup_ns,baseline_hold_ns,predicted_wirelength_um,synthesis_id
+counter32,A_relaxed,0.06937000000000004,0.038,3534.718719017105,MLDEMO_21773a6f_99f671f372_g_relaxed
+counter32,A_shape,0.03258500000000001,0.038,2759.6871444982735,MLDEMO_21773a6f_99f671f372_g_relaxed
+counter32,A_tight,0.027675000000000005,0.038,2773.030123505057,MLDEMO_21773a6f_99f671f372_g_relaxed
+demo_mod_counter,A_relaxed,0.07024,0.025,3262.1987876739836,MLDEMO_6ff75e24_145450f6e8_g_relaxed
+demo_mod_counter,A_shape,0.027435000000000008,0.025,2563.647027794072,MLDEMO_6ff75e24_145450f6e8_g_relaxed
+demo_mod_counter,A_tight,0.02530000000000001,0.025,2564.1061816772185,MLDEMO_6ff75e24_145450f6e8_g_relaxed

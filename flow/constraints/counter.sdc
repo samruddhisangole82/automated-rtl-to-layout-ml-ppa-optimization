@@ -1,0 +1,6 @@
+create_clock -name clk -period $period_ns [get_ports clk]
+set_clock_uncertainty 0.1 [get_clocks clk]
+set_input_delay 0.1 -clock [get_clocks clk] [remove_from_collection [all_inputs] [get_ports clk]]
+set_output_delay 0.3 -clock [get_clocks clk] [all_outputs]
+set_max_transition 0.08 [current_design]
+set_max_fanout 8 [current_design]

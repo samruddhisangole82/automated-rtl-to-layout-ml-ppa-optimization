@@ -1,0 +1,7 @@
+design,setting,period_ns,predicted_wns_ns,predicted_area_um2,reference_id
+counter32,g_fast,1.25,0.11163051838511785,931.2616620228458,MLDEMO_21773a6f_99f671f372_g_reference
+counter32,g_balanced,1.45,0.20961812537686014,931.2616620228458,MLDEMO_21773a6f_99f671f372_g_reference
+counter32,g_relaxed,1.65,0.3858763079968573,918.0241868704431,MLDEMO_21773a6f_99f671f372_g_reference
+demo_mod_counter,g_fast,1.25,-0.0596727316397389,819.4582947579349,MLDEMO_6ff75e24_145450f6e8_g_reference
+demo_mod_counter,g_balanced,1.45,0.036595560934756584,819.4582947579349,MLDEMO_6ff75e24_145450f6e8_g_reference
+demo_mod_counter,g_relaxed,1.65,0.2323097989651597,811.6139156279042,MLDEMO_6ff75e24_145450f6e8_g_reference
