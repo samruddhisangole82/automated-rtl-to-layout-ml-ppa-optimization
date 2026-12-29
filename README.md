@@ -1,7 +1,5 @@
 # Automated RTL-to-Layout Flow and ML-Assisted PPA Optimization
 
-[![RTL and report checks](https://github.com/pratham8530/rtl-qor-ml-sideA/actions/workflows/checks.yml/badge.svg)](https://github.com/pratham8530/rtl-qor-ml-sideA/actions/workflows/checks.yml)
-
 [EDA flow](#from-rtl-to-routing) · [Model scores](#forecasts-on-held-out-designs) · [Counter measurements](#two-measured-layout-comparisons) · [Run the project](#run-the-project) · [Project brief](docs/project-brief.pdf)
 
 **Can we reduce the number of ASIC implementation runs while meeting timing?** For our final-year project at Vishwakarma Institute of Technology, Pune, we automated the GPDK045 (45 nm) flow with Python and Tcl. We used Cadence Xcelium, Genus and Innovus to measure power, performance and area (PPA) and trained models to shortlist settings for verification.
