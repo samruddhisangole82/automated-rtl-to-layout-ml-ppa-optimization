@@ -15,7 +15,7 @@ In the [two-counter demo](#how-the-recommendations-were-tested), we ran one base
 <table>
 <tr>
   <td width="33%" align="center" valign="top">
-    <a href="docs/media/counter-3d-nangate45.mp4"><img src="docs/media/counter-3d-nangate45.gif" width="240" alt="3D view of the metal layers and signal routes on the baseline and ML-selected counter floorplans"></a><br>
+    <a href="docs/media/counter-3d-nangate45.mp4"><img src="docs/media/counter-3d-nangate45-30fps.webp" width="240" alt="3D view of the metal layers and signal routes on the baseline and ML-selected counter floorplans"></a><br>
     <a href="docs/media/counter-3d-nangate45.mp4"><strong>32-bit counter in 3D</strong></a><br>
     21 s · MP4
   </td>
