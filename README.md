@@ -13,21 +13,8 @@ In the [two-counter demo](#how-the-recommendations-were-tested), we ran one base
 ## Counter routing and prediction results
 
 <p align="center">
-  <a href="docs/media/counter-3d-nangate45.mp4"><strong>32-bit counter in 3D</strong></a><br>
-  <a href="docs/media/counter-3d-nangate45.mp4"><img src="docs/media/counter-3d-nangate45-30fps.webp" width="360" alt="3D view of the metal layers and signal routes on the baseline and ML-selected counter floorplans"></a><br>
-  21 s · MP4
-</p>
-
-<p align="center">
-  <a href="docs/media/density.mp4"><strong>Placement density</strong></a><br>
-  <a href="docs/media/density.mp4"><img src="docs/media/density.gif" width="360" alt="Measured density versus the copied baseline and the ML forecast"></a><br>
-  10 s · MP4
-</p>
-
-<p align="center">
-  <a href="docs/media/wirelength.mp4"><strong>Wirelength forecasts</strong></a><br>
-  <a href="docs/media/wirelength.mp4"><img src="docs/media/wirelength.gif" width="360" alt="Share of wirelength forecasts within each error limit"></a><br>
-  11 s · MP4
+  <a href="docs/media/counter-3d-nangate45.mp4"><img src="docs/media/counter-3d-nangate45-30fps.webp" width="32%" alt="3D view of the metal layers and signal routes on the baseline and ML-selected counter floorplans"></a> <a href="docs/media/density.mp4"><img src="docs/media/density.gif" width="32%" alt="Measured density versus the copied baseline and the ML forecast"></a> <a href="docs/media/wirelength.mp4"><img src="docs/media/wirelength.gif" width="32%" alt="Share of wirelength forecasts within each error limit"></a><br>
+  <a href="docs/media/counter-3d-nangate45.mp4">32-bit counter in 3D</a> · <a href="docs/media/density.mp4">Placement density</a> · <a href="docs/media/wirelength.mp4">Wirelength forecasts</a>
 </p>
 
 **Counter video.** We carried the selected utilization and aspect ratio into a separate OpenROAD run on Nangate45. Both layouts met timing at 1.65 ns. The taller floorplan used **4.14% less wire** and **18.5% more die area**. [See the original GPDK045 measurements](#two-measured-layout-comparisons).
